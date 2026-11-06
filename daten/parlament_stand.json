@@ -1,9 +1,9 @@
 {
- "geprueft": "2026-10-28",
+ "geprueft": "2026-11-06",
  "geschaeft": "26.023",
  "titel": "Paket «Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU (Bilaterale III)»",
  "status": "Mehrere Entwürfe in Beratung",
- "aktualisiert": "2026-10-26T10:38:13Z",
+ "aktualisiert": "2026-11-06T13:42:47Z",
  "entwuerfe": {
   "0": {
    "titel": "Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Union und der Europäischen Atomgemeinschaft andererseits über die Teilnahme der Schweizerischen Eidgenossenschaft an Programmen der Union",
@@ -57,9 +57,19 @@
    "titel": "Bundesbeschluss über die Genehmigung des Protokolls zwischen der Schweiz und der EU über die parlamentarische Zusammenarbeit (Bilaterale III)",
    "beschluesse": [
     [
+     "2026-09-28",
+     "SR",
+     "Beginn der Debatte"
+    ],
+    [
+     "2026-09-29",
+     "SR",
+     "Fortsetzung"
+    ],
+    [
      "2026-09-30",
      "SR",
-     "Beschluss gemäss Entwurf"
+     "Beschluss abweichend vom Entwurf"
     ]
    ]
   },
@@ -115,13 +125,35 @@
   },
   "11": {
    "titel": "",
-   "beschluesse": []
+   "beschluesse": [
+    [
+     "2026-09-30",
+     "SR",
+     "Zurückgezogen"
+    ]
+   ]
   },
   "12": {
    "titel": "",
-   "beschluesse": []
+   "beschluesse": [
+    [
+     "2026-10-01",
+     "SR",
+     "Nichteintreten"
+    ]
+   ]
   },
   "13": {
+   "titel": "",
+   "beschluesse": [
+    [
+     "2026-10-01",
+     "SR",
+     "Nichteintreten"
+    ]
+   ]
+  },
+  "14": {
    "titel": "",
    "beschluesse": []
   }
