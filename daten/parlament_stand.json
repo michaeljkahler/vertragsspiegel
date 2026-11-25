@@ -1,9 +1,9 @@
 {
- "geprueft": "2026-11-14",
+ "geprueft": "2026-11-25",
  "geschaeft": "26.023",
  "titel": "Paket «Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU (Bilaterale III)»",
  "status": "Mehrere Entwürfe in Beratung",
- "aktualisiert": "2026-11-13T14:30:45Z",
+ "aktualisiert": "2026-11-24T18:00:33Z",
  "entwuerfe": {
   "0": {
    "titel": "Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Union und der Europäischen Atomgemeinschaft andererseits über die Teilnahme der Schweizerischen Eidgenossenschaft an Programmen der Union",
@@ -87,9 +87,19 @@
    "titel": "Bundesbeschluss über den Verpflichtungskredit für den Bereich der Migration im Rahmen des Schweizer Beitrags zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU für die Jahre 2030–2036",
    "beschluesse": [
     [
+     "2026-09-28",
+     "SR",
+     "Beginn der Debatte"
+    ],
+    [
+     "2026-09-29",
+     "SR",
+     "Fortsetzung"
+    ],
+    [
      "2026-09-30",
      "SR",
-     "Beschluss gemäss Entwurf"
+     "Beschluss abweichend vom Entwurf"
     ]
    ]
   },
@@ -97,9 +107,19 @@
    "titel": "Bundesbeschluss über den Verpflichtungskredit für die einmalige zusätzliche finanzielle Verpflichtung im Bereich der Kohäsion im Rahmen des Abkommens über den regelmässigen finanziellen Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der EU",
    "beschluesse": [
     [
+     "2026-09-28",
+     "SR",
+     "Beginn der Debatte"
+    ],
+    [
+     "2026-09-29",
+     "SR",
+     "Fortsetzung"
+    ],
+    [
      "2026-09-30",
      "SR",
-     "Beschluss gemäss Entwurf"
+     "Beschluss abweichend vom Entwurf"
     ]
    ]
   },
@@ -107,9 +127,19 @@
    "titel": "Bundesbeschluss über einen Verpflichtungskredit für die Finanzierung der Schweizer Beteiligung am EU-Bildungsprogramm Erasmus+ im Jahr 2027",
    "beschluesse": [
     [
-     "2026-10-01",
+     "2026-09-28",
      "SR",
-     "Beschluss gemäss Entwurf"
+     "Beginn der Debatte"
+    ],
+    [
+     "2026-09-29",
+     "SR",
+     "Fortsetzung"
+    ],
+    [
+     "2026-09-30",
+     "SR",
+     "Beschluss abweichend vom Entwurf"
     ]
    ]
   },
@@ -154,6 +184,14 @@
    ]
   },
   "14": {
+   "titel": "",
+   "beschluesse": []
+  },
+  "15": {
+   "titel": "",
+   "beschluesse": []
+  },
+  "16": {
    "titel": "",
    "beschluesse": []
   }
