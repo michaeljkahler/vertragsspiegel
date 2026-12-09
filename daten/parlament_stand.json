@@ -1,9 +1,9 @@
 {
- "geprueft": "2026-12-02",
+ "geprueft": "2026-12-09",
  "geschaeft": "26.023",
  "titel": "Paket «Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU (Bilaterale III)»",
  "status": "Mehrere Entwürfe in Beratung",
- "aktualisiert": "2026-12-01T11:16:53Z",
+ "aktualisiert": "2026-12-08T09:24:29Z",
  "entwuerfe": {
   "0": {
    "titel": "Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Union und der Europäischen Atomgemeinschaft andererseits über die Teilnahme der Schweizerischen Eidgenossenschaft an Programmen der Union",
@@ -31,7 +31,13 @@
   },
   "2": {
    "titel": "Bundesbeschluss über die Genehmigung und die Umsetzung des Abkommens zwischen der Schweiz und der EU über Elektrizität (Bilaterale III)",
-   "beschluesse": []
+   "beschluesse": [
+    [
+     "2026-12-07",
+     "SR",
+     "Ablehnung in der Gesamtabstimmung "
+    ]
+   ]
   },
   "3": {
    "titel": "Bundesbeschluss über die Genehmigung und die Umsetzung des Protokolls zwischen der Schweiz und der EU über die Lebensmittelsicherheit (Bilaterale III)",
@@ -185,13 +191,23 @@
   },
   "14": {
    "titel": "",
-   "beschluesse": []
+   "beschluesse": [
+    [
+     "2026-12-07",
+     "SR",
+     "Ablehnung in der Gesamtabstimmung (= Nichteintreten)"
+    ]
+   ]
   },
   "15": {
    "titel": "",
    "beschluesse": []
   },
   "16": {
+   "titel": "",
+   "beschluesse": []
+  },
+  "17": {
    "titel": "",
    "beschluesse": []
   }
