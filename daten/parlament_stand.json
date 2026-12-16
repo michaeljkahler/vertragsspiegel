@@ -1,9 +1,9 @@
 {
- "geprueft": "2026-12-09",
+ "geprueft": "2026-12-16",
  "geschaeft": "26.023",
  "titel": "Paket «Stabilisierung und Weiterentwicklung der Beziehungen Schweiz–EU (Bilaterale III)»",
  "status": "Mehrere Entwürfe in Beratung",
- "aktualisiert": "2026-12-08T09:24:29Z",
+ "aktualisiert": "2026-12-16T06:46:23Z",
  "entwuerfe": {
   "0": {
    "titel": "Abkommen zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Union und der Europäischen Atomgemeinschaft andererseits über die Teilnahme der Schweizerischen Eidgenossenschaft an Programmen der Union",
@@ -26,6 +26,16 @@
      "2026-09-30",
      "SR",
      "Beschluss abweichend vom Entwurf"
+    ],
+    [
+     "2026-12-07",
+     "NR",
+     "Beginn der Debatte"
+    ],
+    [
+     "2026-12-08",
+     "NR",
+     "Fortsetzung"
     ]
    ]
   },
@@ -45,7 +55,7 @@
     [
      "2026-10-01",
      "SR",
-     "Beschluss gemäss Entwurf"
+     "Beschluss abweichend vom Entwurf"
     ]
    ]
   },
@@ -75,7 +85,7 @@
     [
      "2026-09-30",
      "SR",
-     "Beschluss abweichend vom Entwurf"
+     "Beschluss gemäss Entwurf"
     ]
    ]
   },
@@ -85,7 +95,7 @@
     [
      "2026-10-01",
      "SR",
-     "Beschluss abweichend vom Entwurf"
+     "Beschluss gemäss Entwurf"
     ]
    ]
   },
@@ -105,7 +115,7 @@
     [
      "2026-09-30",
      "SR",
-     "Beschluss abweichend vom Entwurf"
+     "Beschluss gemäss Entwurf"
     ]
    ]
   },
@@ -125,7 +135,7 @@
     [
      "2026-09-30",
      "SR",
-     "Beschluss abweichend vom Entwurf"
+     "Beschluss gemäss Entwurf"
     ]
    ]
   },
@@ -145,7 +155,17 @@
     [
      "2026-09-30",
      "SR",
-     "Beschluss abweichend vom Entwurf"
+     "Beschluss gemäss Entwurf"
+    ],
+    [
+     "2026-12-10",
+     "NR",
+     "Beginn der Debatte"
+    ],
+    [
+     "2026-12-14",
+     "NR",
+     "Zustimmung"
     ]
    ]
   },
